@@ -16,3 +16,8 @@ I am passionate about designing and developing systems with a focus on making pe
   <img src="https://images.credly.com/size/100x100/images/e6029208-54bd-4ae3-8859-c8082624f475/Editable-Insignias-Ingles-Tic.png" alt="English and ICT">
 </a>
 </div>
+
+<br>
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/L3L51P8HGU)
+
